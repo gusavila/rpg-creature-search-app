@@ -1,0 +1,240 @@
+:root {
+  --gray: #6b6b6b;
+  --lightgray: #f0f0f0;
+  --lightergray: #f8f8f8;
+  --fire: #fa4b4b;
+  --water: #3acff5;
+  --rock: #da997b;
+  --electric: #d3d312;
+  --dragon: #e48c45;
+  --grass: #90d429;
+  --poison: #b044ee;
+  --ice: #4ae7e7;
+  --fairy: #55ebb9;
+  --ground: #97644d;
+  --fying: #b0d1e7;
+  --bug: #7e9c70;
+  --dark: #5f4170;
+  --psychic: #d688e0;
+  --steel: #8da8ca;
+  --ghost: #a296e4;
+}
+
+* {
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+  font-size: 0.8rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--gray);
+  line-height: 1.4rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.card-container {
+  padding: 1.6rem;
+  width: 400px;
+  box-shadow: 0px 2px 12px rgba(141, 141, 141, 0.2);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.input-field {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 4px;
+}
+
+.input-field input {
+  padding: 4px 10px;
+  border-radius: 1rem;
+  border: 1px solid var(--gray);
+  color: var(--gray);
+}
+
+.input-field button {
+  padding: 4px 8px;
+  border-radius: 1rem;
+  border: 1px solid var(--fire);
+  background-color: var(--fire);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.input-field button:hover {
+  box-shadow: 0px 2px 8px rgba(59, 59, 59, 0.2);
+  transform: translateY(-2px);
+}
+
+.output {
+  background-color: var(--lightergray);
+  padding: 1rem;
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  min-height: 180px;
+  border-radius: 6px;
+}
+
+.creature-name-and-id {
+  display: flex;
+  flex-direction: row;
+  column-gap: 5px;
+}
+
+.creature-weight-and-height {
+  font-size: 0.7rem;
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+}
+
+.special-container {
+    background-color: rgb(238, 238, 238);
+    margin-top: 4px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    padding: 6px;
+}
+
+.special-container > div {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    column-gap: 6px;
+}
+
+.special {
+    color: #fff;
+    background-color: var(--fire);
+    width: fit-content;
+    padding: 2px 8px;
+    border: 2px solid rgb(211, 211, 211);
+    border-radius: 4px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 16px;
+}
+
+.special-name {
+    color: var(--fire);
+    font-weight: bold;
+}
+
+.table {
+    background-color: var(--lightergray);
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.table tr {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.base {
+    background-color: var(--fire);
+    margin: 2px 0;
+    padding: 0 6px;
+    color: #fff;
+    border-radius: 6px;
+}
+
+#types {
+  display: flex;
+  flex-direction: row;
+  column-gap: 5px;
+}
+
+.type {
+  padding: 2px 6px;
+  font-size: 0.6rem;
+  letter-spacing: 0.1rem;
+  border-radius: 4px;
+  line-height: 1rem;
+  color: #fff;
+}
+
+.water {
+  background-color: var(--water);
+}
+
+.rock {
+  background-color: var(--rock);
+}
+
+.fire {
+    background-color: var(--fire);
+}
+
+.electric {
+    background-color: var(--electric);
+}
+
+.dragon {
+    background-color: var(--dragon);
+}
+
+.grass {
+    background-color: var(--grass);
+}
+
+.poison {
+    background-color: var(--poison);    
+}
+
+.ice {
+    background-color: var(--ice);
+}
+
+.fairy {
+    background-color: var(--fairy);
+}
+
+.ground {
+    background-color: var(--ground);
+}
+
+.flying {
+    background-color: var(--fying);
+}
+
+.bug {
+    background-color: var(--bug);
+}
+
+.dark {
+    background-color: var(--dark);
+}
+
+.psychic {
+    background-color: var(--psychic);
+}
+
+.steel {
+    background-color: var(--steel);
+}
+
+.ghost {
+    background-color: var(--ghost);
+}

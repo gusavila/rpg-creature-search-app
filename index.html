@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Creature Search App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>RPG Creature Search App</h1>
+      <form class="input-field">
+        <p>Search for creature name or ID:</p>
+        <div>
+          <input required id="search-input" />
+          <button id="search-button">Search</button>
+        </div>
+      </form>
+      <div class="card-container">
+        <div class="output">
+          <div class="creature-name-and-id">
+            <h3 id="creature-name"></h3>
+            <span id="creature-id"></span>
+          </div>
+          <div class="creature-weight-and-height">
+            <p id="weight"></p>
+            <p id="height"></p>
+          </div>
+
+          <span id="types"></span>
+          <span id="special"></span>
+        </div>
+        <table class="table">
+          <tr>
+            <td class="base">Base</td>
+            <td class="base">Stats</td>
+          </tr>
+          <tr>
+            <td class="base">HP:</td>
+            <td id="hp"></td>
+          </tr>
+          <tr>
+            <td class="base">Attack:</td>
+            <td id="attack"></td>
+          </tr>
+          <tr>
+            <td class="base">Defense:</td>
+            <td id="defense"></td>
+          </tr>
+          <tr>
+            <td class="base">Sp. Attack:</td>
+            <td id="special-attack"></td>
+          </tr>
+          <tr>
+            <td class="base">Sp. Defense:</td>
+            <td id="special-defense"></td>
+          </tr>
+          <tr>
+            <td class="base">Speed:</td>
+            <td id="speed"></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
